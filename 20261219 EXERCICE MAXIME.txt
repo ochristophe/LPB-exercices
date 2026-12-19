@@ -1,0 +1,79 @@
+EXERCICE MAXIME
+QUESTION 1
+ENONCE :
+<h1>Mon site<h1>
+<img href="chat.jpg" alt="Un chat">
+<a src="contact.html">Me contacter</a>
+
+REPONSE :
+<h1>Mon site<h1>
+<a href="chat.jpg" alt="Un chat"></a>
+<img src="contact.html" alt="Me contacter">
+
+QUESTION 2
+ENONCE :
+
+p { color: blue; }
+#intro { color: green; }
+.important { color: red; }
+
+<p>Texte A</p>
+<p class="important">Texte B</p>
+<p id="intro" class="important">Texte C</p>
+
+REPONSE :
+
+TEXTE A : bleu (p)
+TEXTE B : rouge (class important)
+TEXTE C : vert (id intro)
+
+QUESTION 3
+ENONCE :
+
+const prix = [5, 10, 20];
+let total = 0;
+
+for (const p of prix) {
+  if (p >= 10) {
+    total = total + p;
+  }
+}
+
+console.log(total);
+console.log('5' + 3);
+
+REPONSE :
+JE NE SAIS PAS, PAS ENCORE FAIT DE JAVASCRIPT, ET PAS ENVIE DE DEVINER
+
+QUESTION 4
+ENONCE :
+
+<?php
+$prenom = 'Sarah';
+$age = 18;
+
+if ($age > 18) {
+    $statut = 'majeure';
+} else {
+    $statut = 'mineure';
+}
+
+echo $prenom . ' est ' . $statut;
+
+REPONSE 
+Sarah est mineure
+A changer le signe > en >= pour que Sarah soit majeure
+
+QUESTION 5
+ENONCE :
+
+Pour chaque tâche, choisissez le langage le plus adapté : HTML, CSS, JavaScript ou PHP.
+
+    Mettre un titre et un paragraphe dans une page. REPONSE : HTML
+    Changer la couleur d'un bouton quand la souris passe dessus. REPONSE : CSS
+    Afficher un message quand on clique sur un bouton, sans recharger la page. REPONSE : JavaScript
+    Enregistrer un formulaire d'inscription dans une base de données. REPONSE : PHP
+
+Dernière question : lequel de ces 4 langages s'exécute sur le serveur, et pas dans le navigateur ? REPONSE : PHP
+
+
